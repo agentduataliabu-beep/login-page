@@ -1,0 +1,13 @@
+{
+  "name": "mining-theme-login",
+  "version": "1.0.0",
+  "description": "Login page with mining industry theme",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["login", "mining", "theme"],
+  "author": "",
+  "license": "MIT"
+}
